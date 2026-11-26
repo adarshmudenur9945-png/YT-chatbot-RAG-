@@ -6,3 +6,4 @@ youtube-transcript-api
 numpy
 python-dotenv
 pydantic
+requests
